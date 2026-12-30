@@ -149,7 +149,7 @@ DASHBOARD = """
     <button class="btn" onmousedown="cmd('reverse')"  onmouseup="cmd('stop')" ontouchstart="cmd('reverse')" ontouchend="cmd('stop')">▼</button>
     <div></div>
   </div>
-  <p class="hint">keyboard: arrow keys to drive · space to stop</p>
+  <p class="hint">keyboard: arrow keys to drive, space to stop</p>
   <div id="obs-panel">
     <div id="obs-header">
       <span id="obs-label">VLM Observation</span>

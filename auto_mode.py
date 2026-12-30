@@ -24,13 +24,13 @@ def run():
             now  = time.time()
 
             if dist is None:
-                print("Sensor timeout — stopping")
+                print("Sensor timeout, stopping")
                 motors.stop()
             elif dist > SAFE_DISTANCE_CM:
-                print(f"Clear ({dist:.1f} cm) — forward")
+                print(f"Clear ({dist:.1f} cm), going forward")
                 motors.forward(DRIVE_SPEED)
             else:
-                print(f"Obstacle at {dist:.1f} cm — avoiding")
+                print(f"Obstacle at {dist:.1f} cm, avoiding")
                 motors.stop()
                 time.sleep(0.3)
                 motors.reverse(DRIVE_SPEED)
